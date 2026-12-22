@@ -4,8 +4,8 @@
 > Без отчёта шаг не принимается.
 
 - **Ссылка на Pages:** https://твой-логин.github.io/kitis-de/steps/step-NN-.../
-- **Ссылка на папку шага в репозитории:** https://github.com/...
-- **Автопроверка:** N / M (прогнал check.html, число честное)
+- **Ссылка на папку шага в репозитории:** [https://github.com/...](https://github.com/dmiitev/kitis-de-isr-main/tree/main/kitis-de-isr-main/steps/step-04-js-data)
+- **Автопроверка:**10/ 10 (прогнал check.html, число честное)
 
 ## Что сделано
 
